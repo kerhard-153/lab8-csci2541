@@ -11,3 +11,17 @@ Although there is no jump behavior in our top-down game, I think that parts of
 this behavior can be used to implement attacks using a warmup timer (possibly
 moving the sprite slightly backward at the key press) and a cooldown timer that
 prevents button mashing.
+
+12-2
+
+When I added the log statement to the beginning of the stop falling method, it 
+showed a higher number than in exercise 12-1. This is because as the fall progresses,
+the velocity will due to gravity. The number that the console showed was 462
+pixels per second, or 7.7 pixels per frame. When looking at the fall while playing 
+the game, the change in velocity isn't very noticeable, but if it stayed the same 
+throughout the fall, it would look unnatural. This exercise made me think deeper 
+into the velocity of events in games, which is a driving factor of how they appear 
+realistic to the player. I was struggling this week trying to implement my attack
+behavior (slashing), but I think I have a much better understanding after reading
+chapter 12 for the deeper integration of velocity into behaviors, as well as a 
+little bit of chapter 13 for sprite animations.
