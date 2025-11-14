@@ -1,0 +1,13 @@
+12-1
+
+In the sprite's fall method, I added the a log statement that would show the
+vertical velocity of the runner's fall, which was about 311 pixels per second. 
+To get the pixels per frame, since 303 pixels and 60 frames were both per second,
+I divided 311 by 60 to get about 5.18 pixels per frame. The runner falls at this rate,
+which puts it in a slightly different perpective. This part of the chapter helped 
+me to understand how to replicate gravity with equations that are relatively
+simple if you understand what values in the game need to be used for each variable.
+Although there is no jump behavior in our top-down game, I think that parts of
+this behavior can be used to implement attacks using a warmup timer (possibly
+moving the sprite slightly backward at the key press) and a cooldown timer that
+prevents button mashing.
