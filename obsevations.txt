@@ -25,3 +25,17 @@ realistic to the player. I was struggling this week trying to implement my attac
 behavior (slashing), but I think I have a much better understanding after reading
 chapter 12 for the deeper integration of velocity into behaviors, as well as a 
 little bit of chapter 13 for sprite animations.
+
+12-3
+
+I am not completely sure that this is the way the book intended this to be done,
+but in the runner's fall and stop falling functions, I set the time rate to 0.3 (fall),
+and then back to 1.0 (stop falling), as well as setting the gravity to 3.0. First I 
+noticed that the vertical velocity was off form changing the gravity, making the
+fall behavior stretch out more horizontally. In the logs, the rate was much slower 
+than before. Compared to 311 pixels per frame, it was around 92 pixels per frame. 
+This makes sense because the runner's fall method is being called with the pixels 
+per second as an argument. The gravity force (meters) is being multiplied by the 
+elapsed time that has been converted to seconds. Then it is multiplied by the 
+pixels per meter to accommodate for the actual game size. If the time rate becomes
+0.3 instead of 1.0, the fall rate is modified by the elapsed time.
